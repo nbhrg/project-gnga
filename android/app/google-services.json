@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "533756935579",
+    "firebase_url": "https://gnga-c112b-default-rtdb.firebaseio.com",
+    "project_id": "gnga-c112b",
+    "storage_bucket": "gnga-c112b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:533756935579:android:0d6c928330377f31e0b53e",
+        "android_client_info": {
+          "package_name": "com.example.g_nga"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD89w6L0xLyohavp4KsDbbSr_qR5O11rnM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
